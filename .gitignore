@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.env
+*.env
+!/.env.example
+server/uploads/*
+!server/uploads/.gitkeep
+coverage/
+*.log
+
+# Local database and editor files
+*.sqlite
+*.sqlite3
+.vscode/
+.DS_Store
+
+# Generated files
+__pycache__/
+*.py[cod]
+*.zip
